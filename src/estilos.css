@@ -1,0 +1,38 @@
+/* Estilos Generales */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+input, button {
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    width: 85%;
+    font-size: 16px;
+}
+
+.resultado {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Estilos para Escaner y Cifrado (Verde/Menta) */
+.escaner-page { background-color: #e8f5e9; }
+.escaner-page h1 { color: #2e7d32; }
+.escaner-page button { background-color: #a5d6a7; color: #1b5e20; border: none; font-weight: bold; cursor: pointer; }
+.escaner-page .resultado { background: #c8e6c9; border: 1px dashed #2e7d32; }
+.error-box { background: #ffcdd2 !important; color: #b71c1c; border: 1px solid #b71c1c !important; }
